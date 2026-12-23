@@ -72,7 +72,7 @@ The 1536 × 2288 PNG contains eight columns and eleven rows of 192 × 208 pixel 
 
 From the repository root with Python 3.10+ and Pillow 10+ with WebP support, run `python3 test_pack.py`. Expect two passing tests covering lossless PNG/WebP equality, cell layout, both installation paths, repeat installation and overwrite protection.
 
-With claude-pet installed, run `claude-pet preview hormagaunt -o check.png` after setup. Expect v2, 192 × 208 cells, nine animations and 16 look poses. The renderer counts the neutral pose as a seventh idle frame. In the demo, check that the eyes stay yellow while the claws stay red.
+With claude-pet installed, run `claude-pet preview hormagaunt -o check.png` after setup. Expect v2, 192 × 208 cells, nine animations and 16 look poses. The renderer counts the neutral pose as a seventh idle frame. In the demo, check that the eyes stay yellow while the claws stay red. Step through all.gif and follow the two large scythes and two smaller claws through each pose. The smaller claws should flank the large pair in all 16 front views. In side views, check for overlap during crouches and for any claw popping out of place between frames.
 
 ## Credits
 
