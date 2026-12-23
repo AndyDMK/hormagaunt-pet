@@ -1,6 +1,6 @@
 # Hormagaunt
 
-A pixel-art Tyranid companion for ChatGPT Work mode. It waves a scythe, ducks into a crouch when a task fails, and turns its head to follow the cursor.
+A yellow-eyed pixel-art Tyranid companion for ChatGPT Work mode. It waves a scythe, ducks into a crouch when a task fails, and turns its head to follow the cursor.
 
 ![Hormagaunt cycling through its animations and gaze directions](all.gif)
 
