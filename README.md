@@ -4,7 +4,15 @@ A yellow-eyed pixel-art Tyranid companion for ChatGPT Work mode. It waves a scyt
 
 ![Hormagaunt cycling through its animations and gaze directions](all.gif)
 
-## Use the sprite sheet
+[![Adopt Hormagaunt in ChatGPT](https://img.shields.io/badge/Adopt_Hormagaunt_in_ChatGPT-116B54?style=for-the-badge)](https://chatgpt.com/s/sharepet_6b2c1aec1bfc8191b9318a5f7502a3d0)
+
+Open the link and sign in to ChatGPT to adopt your own copy. Then ask in Work mode:
+
+> Make Hormagaunt my active pet.
+
+If the link opens a regular chat, paste the [adoption link](https://chatgpt.com/s/sharepet_6b2c1aec1bfc8191b9318a5f7502a3d0) into a chat with Work Pets available and ask ChatGPT to adopt and activate the pet.
+
+## Manual setup with the sprite sheet
 
 Download [pet.png](pet.png) at its original size. Attach it in a ChatGPT session with Work Pets available and ask:
 
