@@ -1,0 +1,8 @@
+{
+  "id": "hormagaunt",
+  "displayName": "Hormagaunt",
+  "description": "A yellow-eyed pixel-art Tyranid with slate armour and crimson scythes.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 2,
+  "kind": "animal"
+}
